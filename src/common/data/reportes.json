@@ -1,0 +1,16 @@
+[
+    {
+        "codigo":"10",
+        "nombre":"Pagos de matricula nuevo ingreso",
+        "url":"NuevoIngreso/Archivo/pagos_matricula_ni",
+        "modulo":"NI",
+        "estado":"1"
+    },
+    {
+        "codigo":"10000",
+        "nombre":"pruebas",
+        "url":"Academica/RegistroAcademico/Archivo/Test",
+        "modulo":"NI",
+        "estado":"0"
+    }
+]

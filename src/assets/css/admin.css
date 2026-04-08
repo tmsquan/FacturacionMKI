@@ -1,0 +1,57 @@
+.img-nav {
+    height: 60px;
+    width: 59px;
+}
+
+.linkHover:hover {
+    background-color: #8b0f15;
+    color: #ffffff;
+}
+
+
+.accordion-button:hover {
+    background-color: #8b0f15 !important;
+}
+
+.accordion {
+    border: none !important;
+    border-width: 1px;
+    padding: 0 !important;
+}
+
+.headerAcordion {
+    margin-bottom: 0;
+}
+
+.accordion-button:focus {
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.accordion-button {
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+    margin-bottom: 0;
+}
+
+.accordion-item {
+    border: none;
+    padding: 0;
+}
+
+.isActived {
+    background-color: #8b0f15;
+}
+
+
+.offcanvas-body.left {
+    padding: 0 !important;
+}
+.tpr-col {
+  max-width: 220px;      /* ancho máximo de la celda */
+  white-space: nowrap;   /* no hace saltos de línea */
+  overflow: hidden;      /* oculta lo que se sale */
+  text-overflow: ellipsis; /* agrega los "..." */
+}

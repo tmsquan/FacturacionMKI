@@ -1,0 +1,224 @@
+/* Estilo del diálogo */
+.dialogo {
+  border: none;
+  /*border-radius: 10px;*/
+  padding: 0 20;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  /* width: 95%;
+  min-width: 100%; */
+  animation: fadeIn 0.3s ease-out;
+  min-width: 100%;
+  min-height: auto;
+}
+
+/* Contenido interno del diálogo */
+.contenido-dialogo {
+  /*padding: 5px;*/
+  padding-top: 1%;
+  /*background-color: white;*/
+  /*border-radius: 5px;*/
+  
+}
+/* Animación Dialog*/
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fullscreen-dialog {
+  position: fixed !important;
+  inset: 0 !important;               /* top: 0; left: 0; right: 0; bottom: 0 */
+  width: 100vw !important;
+  height: 100vh !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none;
+  /*background: white;*/
+  z-index: 1050;
+  overflow: auto;
+}
+
+.swal2-container {
+  z-index: 9999 !important;
+}
+.loaderProceso {
+  animation: rotate99 1s infinite;
+  height: 50px;
+  width: 50px;
+}
+
+.loaderProceso:before,
+.loaderProceso:after {
+  border-radius: 50%;
+  content: "";
+  display: block;
+  height: 20px;
+  width: 20px;
+}
+.loaderProceso:before {
+  animation: ball1 1s infinite;
+  background-color: #1a7fd9;
+  box-shadow: 30px 0 0 #ba0000;
+  margin-bottom: 10px;
+}
+.loaderProceso:after {
+  animation: ball2 1s infinite;
+  background-color: #ba0000;
+  box-shadow: 30px 0 0 #1a7fd9;
+}
+
+@keyframes rotate99 {
+  0% {
+    transform: rotate(0deg) scale(0.8);
+  }
+  50% {
+    transform: rotate(360deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(720deg) scale(0.8);
+  }
+}
+
+@keyframes ball1 {
+  0% {
+    box-shadow: 30px 0 0 #ba0000;
+  }
+  50% {
+    box-shadow: 0 0 0 #ba0000;
+    margin-bottom: 0;
+    transform: translate(15px, 15px);
+  }
+  100% {
+    box-shadow: 30px 0 0 #ba0000;
+    margin-bottom: 10px;
+  }
+}
+
+@keyframes ball2 {
+  0% {
+    box-shadow: 30px 0 0 #1a7fd9;
+  }
+  50% {
+    box-shadow: 0 0 0 #1a7fd9;
+    margin-top: -20px;
+    transform: translate(15px, 15px);
+  }
+  100% {
+    box-shadow: 30px 0 0 #1a7fd9;
+    margin-top: 0;
+  }
+}
+.loaderSection {
+    /*min-width: 200px;
+    width: 33.33%;
+    height: 360px;*/
+    padding: 10px;
+    position: relative;
+    display: flex;/*el mas importante*/
+    align-items: center;
+    justify-content: center;
+    /*color: #ccc;
+    cursor: pointer;
+    transition: .2s linear;*/
+}
+
+.loaderInline {
+        height: 5px;
+        width: 5px;
+        color: #1a7fd9;
+        box-shadow: -10px -10px 0 5px,
+                    -10px -10px 0 5px,
+                    -10px -10px 0 5px,
+                    -10px -10px 0 5px;
+        animation: loader-38 6s infinite;
+      }
+
+      @keyframes loader-38 {
+        0% {
+          box-shadow: -10px -10px 0 5px,
+                      -10px -10px 0 5px,
+                      -10px -10px 0 5px,
+                      -10px -10px 0 5px;
+        }
+        8.33% {
+          box-shadow: -10px -10px 0 5px,
+                      10px -10px 0 5px,
+                      10px -10px 0 5px,
+                      10px -10px 0 5px;
+        }
+        16.66% {
+          box-shadow: -10px -10px 0 5px,
+                      10px -10px 0 5px,
+                      10px 10px 0 5px,
+                      10px 10px 0 5px;
+        }
+        24.99% {
+          box-shadow: -10px -10px 0 5px,
+                      10px -10px 0 5px,
+                      10px 10px 0 5px,
+                      -10px 10px 0 5px;
+        }
+        33.32% {
+          box-shadow: -10px -10px 0 5px,
+                      10px -10px 0 5px,
+                      10px 10px 0 5px,
+                      -10px -10px 0 5px;
+        }
+        41.65% {
+          box-shadow: 10px -10px 0 5px,
+                      10px -10px 0 5px,
+                      10px 10px 0 5px,
+                      10px -10px 0 5px;
+        }
+        49.98% {
+          box-shadow: 10px 10px 0 5px,
+                    10px 10px 0 5px,
+                    10px 10px 0 5px,
+                    10px 10px 0 5px;
+        }
+        58.31% {
+          box-shadow: -10px 10px 0 5px,
+                      -10px 10px 0 5px,
+                      10px 10px 0 5px,
+                      -10px 10px 0 5px;
+        }
+        66.64% {
+          box-shadow: -10px -10px 0 5px,
+                      -10px -10px 0 5px,
+                      10px 10px 0 5px,
+                      -10px 10px 0 5px;
+        }
+        74.97% {
+          box-shadow: -10px -10px 0 5px,
+                      10px -10px 0 5px,
+                      10px 10px 0 5px,
+                      -10px 10px 0 5px;
+        }
+        83.3% {
+          box-shadow: -10px -10px 0 5px,
+                      10px 10px 0 5px,
+                      10px 10px 0 5px,
+                      -10px 10px 0 5px;
+        }
+        91.63% {
+          box-shadow: -10px -10px 0 5px,
+                      -10px 10px 0 5px,
+                      -10px 10px 0 5px,
+                      -10px 10px 0 5px;
+        }
+        100% {
+          box-shadow: -10px -10px 0 5px,
+                      -10px -10px 0 5px,
+                      -10px -10px 0 5px,
+                      -10px -10px 0 5px;
+        }
+      }
+
+    

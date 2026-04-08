@@ -1,0 +1,16 @@
+PUBLIC_URL=
+REACT_APP_COMPANY= "PandaDev"
+REACT_APP_APPNAME= "Sistema Academico"
+REACT_APP_API_KEY="b519bcae-3b45-497b-9aaa-f797ba26f561"
+REACT_APP_API_URL="https://api.example.com/zenosama/v1/Core"
+NODE_ENV="production"
+
+REACT_APP_DEFAULTAUTH=fake
+
+REACT_APP_APIKEY=
+REACT_APP_AUTHDOMAIN=
+REACT_APP_DATABASEURL=
+
+GENERATE_SOURCEMAP=false
+
+REACT_APP_REPORTING=https://reporting.example.com/

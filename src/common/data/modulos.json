@@ -1,0 +1,100 @@
+[
+    {
+        "id_padre": 71,
+        "nombre": "Parametros Generales",
+        "img": "pargen",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "id_padre": 6,
+        "nombre": "Planificacion",
+        "img": "planificacion",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "id_padre": 332,
+        "nombre": "Nuevo Ingreso",
+        "img": "nuevo_ingreso",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "id_padre": 1,
+        "nombre": "Registro Academico",
+        "img": "regaca",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "id_padre": 2,
+        "nombre": "Colecturia",
+        "img": "colecturia",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "id_padre": 3,
+        "nombre": "Contabilidad",
+        "img": "contabilidad",
+        "orden": 6,
+        "sistema": "F"
+    },
+    {
+        "id_padre": 4,
+        "nombre": "Planilla",
+        "img": "planilla",
+        "orden": 7,
+        "sistema": "F"
+    },
+    {
+        "id_padre": 9086,
+        "nombre": "Activos",
+        "img": "Activos",
+        "orden": 8,
+        "sistema": "F"
+    },
+    {
+        "id_padre": 9087,
+        "nombre": "Inventario",
+        "img": "Inventario",
+        "orden": 9,
+        "sistema": "F"
+    },
+    {
+        "id_padre": 9088,
+        "nombre": "Compras",
+        "img": "Compras",
+        "orden": 10,
+        "sistema": "F"
+    },
+    {
+        "id_padre": 9132,
+        "nombre": "Bancos",
+        "img": "bancos",
+        "orden": 11,
+        "sistema": "F"
+    },
+    {
+        "id_padre": 5,
+        "nombre": "Seguridad",
+        "img": "seguridad",
+        "orden": 11,
+        "sistema": "U"
+    },
+    {
+        "id_padre": 9133,
+        "nombre": "Presupuesto",
+        "img": "presupuesto",
+        "orden": 12,
+        "sistema": "F"
+    },
+    {
+        "id_padre": 2600,
+        "nombre": "Evaluación",
+        "img": "libreta",
+        "orden": 18,
+        "sistema": "F"
+    }
+]

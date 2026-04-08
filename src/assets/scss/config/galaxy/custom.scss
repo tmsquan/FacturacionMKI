@@ -1,0 +1,276 @@
+/*
+Template Name: Velzon - Admin & Dashboard Template
+Author: Themesbrand
+Website: https://themesbrand.com/
+Contact: support@themesbrand.com
+File: Custom Css File
+*/
+
+//datatables
+.kbunWL, .ddeqMG {
+    .cFDtZf, .efrTRK {
+        color: $table-color;
+    }
+    :is(.kdYplh, .dUdLgu) {
+        background-color: var(--#{$prefix}secondary-bg);
+        border-bottom-color: var(--#{$prefix}border-color);
+    }
+    .dUdLgu {
+        color: $table-color;
+        &:not(:last-of-type) {
+            border-bottom-color: var(--#{$prefix}border-color);
+        }
+    }
+}
+.card-body {
+    .fjmwMg {
+        color: $table-color;
+        background-color: var(--#{$prefix}secondary-bg);
+        border-top-color: var(--#{$prefix}border-color);
+        .flbsZw{
+            color: $table-color;
+            fill: $table-color;
+            &:disabled{
+                color: var(--#{$prefix}tertiary-color);
+                fill: var(--#{$prefix}tertiary-color);
+            }
+        }
+    }
+}
+//react select
+.css-b62m3t-container{
+    .css-13cymwt-control {
+        background-color: var(--#{$prefix}secondary-bg);
+        color: var(--#{$prefix}body-color);
+        border-color: var(--#{$prefix}border-color);
+        &:hover, &:focus {
+            border-color: var(--#{$prefix}primary);
+        }
+        .css-1p3m7a8-multiValue {
+            color: var(--#{$prefix}white);
+            background-color: var(--#{$prefix}primary);
+            .css-wsp0cs-MultiValueGeneric{
+                color: var(--#{$prefix}white);
+            }
+            .css-1u9des2-indicatorSeparator{
+                border-color: var(--#{$prefix}border-color);
+            }
+        }
+    }
+    :is(.css-qbdosj-Input, .css-1dimb5e-singleValue) {
+        color: var(--#{$prefix}body-color);
+    }
+    .css-t3ipsp-control{
+        background-color: var(--#{$prefix}secondary-bg);
+        color: var(--#{$prefix}body-color);
+        border-color: var(--#{$prefix}border-color);
+        .css-1p3m7a8-multiValue {
+            color: var(--#{$prefix}white);
+            background-color: var(--#{$prefix}primary);
+            .css-wsp0cs-MultiValueGeneric{
+                color: var(--#{$prefix}white);
+            }
+            .css-1u9des2-indicatorSeparator{
+                border-color: var(--#{$prefix}border-color);
+            }
+        }
+    }
+    .css-1nmdiq5-menu{
+        background-color: var(--#{$prefix}secondary-bg);
+        color: var(--#{$prefix}body-color);
+        border-color: var(--#{$prefix}border-color);
+        .css-d7l1ni-option {
+            color: $white;
+            background-color: var(--#{$prefix}primary);
+            &:hover, &:active, &:focus {
+                background-color: var(--#{$prefix}primary);
+            }
+        }
+    }
+}
+/*Altera los tabs activos*/
+.nav-tabs .nav-link.active, .nav-tabs .nav-item.show .nav-link {
+  color:white;
+  background-color: $blue-500;/*#daddff;*/
+  /*border-color: #e9ebec #e9ebec #eff2f7;*/
+}
+
+dialog {
+    border: none;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    max-width: 600px;
+    min-width: 600px;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.loaderProceso {
+  animation: rotate99 1s infinite;
+  height: 50px;
+  width: 50px;
+}
+
+.loaderProceso:before,
+.loaderProceso:after {
+  border-radius: 50%;
+  content: "";
+  display: block;
+  height: 20px;
+  width: 20px;
+}
+.loaderProceso:before {
+  animation: ball1 1s infinite;
+  background-color: #1a7fd9;
+  box-shadow: 30px 0 0 #ba0000;
+  margin-bottom: 10px;
+}
+.loaderProceso:after {
+  animation: ball2 1s infinite;
+  background-color: #ba0000;
+  box-shadow: 30px 0 0 #1a7fd9;
+}
+
+@keyframes rotate99 {
+  0% {
+    transform: rotate(0deg) scale(0.8);
+  }
+  50% {
+    transform: rotate(360deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(720deg) scale(0.8);
+  }
+}
+
+@keyframes ball1 {
+  0% {
+    box-shadow: 30px 0 0 #ba0000;
+  }
+  50% {
+    box-shadow: 0 0 0 #ba0000;
+    margin-bottom: 0;
+    transform: translate(15px, 15px);
+  }
+  100% {
+    box-shadow: 30px 0 0 #ba0000;
+    margin-bottom: 10px;
+  }
+}
+
+@keyframes ball2 {
+  0% {
+    box-shadow: 30px 0 0 #1a7fd9;
+  }
+  50% {
+    box-shadow: 0 0 0 #1a7fd9;
+    margin-top: -20px;
+    transform: translate(15px, 15px);
+  }
+  100% {
+    box-shadow: 30px 0 0 #1a7fd9;
+    margin-top: 0;
+  }
+}
+.loaderSection {
+    /*min-width: 200px;
+    width: 33.33%;
+    height: 360px;*/
+    padding: 10px;
+    position: relative;
+    display: flex;/*el mas importante*/
+    align-items: center;
+    justify-content: center;
+    /*color: #ccc;
+    cursor: pointer;
+    transition: .2s linear;*/
+}
+
+/*react-select*/
+.css-9oijg5-control {
+    border-style:none !important;
+    border-width: 0;
+    height: 29px;
+}
+.css-1nmdiq5-menu {
+    background-color: var(--#{$prefix}secondary-bg) !important;
+}
+.css-d7l1ni-option {
+    background-color: rgba($primary, .25) !important;
+}
+/*end react-select*/
+
+.offcanvas-header {
+  padding: 10px 20px;
+}
+
+.sha-19{
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+}
+.sha-29{
+  box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+.sha-32{
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+.sha-34{
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 0px 0px 1px;
+}
+.sha-44{
+  box-shadow: rgba(0, 0, 0, 0.09) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+.sha-63{
+  box-shadow: rgba(136, 165, 191, 0.48) 6px 2px 16px 0px, rgba(255, 255, 255, 0.8) -6px -2px 16px 0px;
+}
+.sha-80{
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 60px 40px -7px;
+}
+.sha-85{
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 0.0625em 0.0625em, rgba(0, 0, 0, 0.25) 0px 0.125em 0.5em, rgba(255, 255, 255, 0.1) 0px 0px 0px 1px inset;
+}
+.sha-87{
+  box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+.sha-89{
+  box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+/*:::::::::::::::::::::::::::::_
+     DevExpress 
+::::::::::::::::::::::::::::::
+*/
+
+.dxrd-toolbar-wrapper{
+    height: 50px !important ;
+}
+.dxrd-toolbar-item, .dxrd-toolbar-item-zoom{
+    padding: 8px 4px !important;
+
+    .dxrd-toolbar-item-separator{
+        top: 0px !important;
+    }
+}
+
+.dxrd-preview-wrapper{
+    top: 55px !important
+}
+
+
+.dxrd-preview.dxrd-designer-wrapper .dxrd-tab-panel-wrapper {
+    margin-top: 55px !important
+}
+/*:::::::::::::::::::::::::::::_
+     select controller
+::::::::::::::::::::::::::::::
+*/
+.css-19mpvtq-control{
+  border-style: none !important;
+}
+.col-text {
+  max-width: 220px;      /* ancho máximo de la celda */
+  white-space: nowrap;   /* no hace saltos de línea */
+  overflow: hidden;      /* oculta lo que se sale */
+  text-overflow: ellipsis; /* agrega los "..." */
+}

@@ -1,0 +1,2418 @@
+[
+    {
+        "codigo": 9159,
+        "nombre": "Areas de Conocimiento",
+        "opcion_padre": 291,
+        "link": "categorias_macroproyecto.aspx",
+        "orden": 0,
+        "sistema": "U"
+    },
+    {
+        "codigo": 7,
+        "nombre": "Estaticos",
+        "opcion_padre": 30,
+        "link": "llamarep.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9,
+        "nombre": "Universidades",
+        "opcion_padre": 71,
+        "link": "empresas.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 12,
+        "nombre": "Solicitud de Ingreso",
+        "opcion_padre": 22,
+        "link": "singreso.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 20,
+        "nombre": "Edificios y Aulas",
+        "opcion_padre": 31,
+        "link": "edificios.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 22,
+        "nombre": "Academica",
+        "opcion_padre": 1,
+        "link": "logo.html",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 28,
+        "nombre": "Ponderaciones",
+        "opcion_padre": 24,
+        "link": "ponderaciones.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 31,
+        "nombre": "Planificacion",
+        "opcion_padre": 6,
+        "link": "logo.html",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 32,
+        "nombre": "Usuarios",
+        "opcion_padre": 5,
+        "link": "seguridad.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 45,
+        "nombre": "Estaticos",
+        "opcion_padre": 43,
+        "link": "llamarep_conta.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 48,
+        "nombre": "Estaticos",
+        "opcion_padre": 47,
+        "link": "llamarep_log.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 52,
+        "nombre": "Movimientos",
+        "opcion_padre": 2,
+        "link": "logo.html",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 54,
+        "nombre": "Cuota",
+        "opcion_padre": 139,
+        "link": "mmovimientos.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 60,
+        "nombre": "Estaticos",
+        "opcion_padre": 59,
+        "link": "llamarep_col.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 74,
+        "nombre": "Estaticos",
+        "opcion_padre": 73,
+        "link": "llamarep_pg.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 80,
+        "nombre": "Unidades",
+        "opcion_padre": 85,
+        "link": "unidades.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 85,
+        "nombre": "Estructura Organizativa",
+        "opcion_padre": 4,
+        "link": "logo.html",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 90,
+        "nombre": "Tipos de Contrato",
+        "opcion_padre": 86,
+        "link": "tipo_contrato.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 94,
+        "nombre": "Tipos de Planilla",
+        "opcion_padre": 88,
+        "link": "tplanilla.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 98,
+        "nombre": "Tipos de Tiempo",
+        "opcion_padre": 87,
+        "link": "tipos_tiempo.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 116,
+        "nombre": "Estaticos",
+        "opcion_padre": 89,
+        "link": "llamarep_sal.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 140,
+        "nombre": "Diplomados",
+        "opcion_padre": 143,
+        "link": "diplomados.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 148,
+        "nombre": "Tirajes por Usuario",
+        "opcion_padre": 276,
+        "link": "tirajes.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 198,
+        "nombre": "Grupos de Aranceles",
+        "opcion_padre": 52,
+        "link": "grupostmo.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 272,
+        "nombre": "Alumnos Potenciales",
+        "opcion_padre": 347,
+        "link": "apotencial.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 284,
+        "nombre": "Tipos de beca",
+        "opcion_padre": 283,
+        "link": "tipos_beca.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 292,
+        "nombre": "Proyectos",
+        "opcion_padre": 291,
+        "link": "proyectos.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 353,
+        "nombre": "Parametros",
+        "opcion_padre": 332,
+        "link": "logo.html",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 357,
+        "nombre": "Generales",
+        "opcion_padre": 350,
+        "link": "llamarep_ni.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 456,
+        "nombre": "Consulta de Alumnos",
+        "opcion_padre": 455,
+        "link": "singreso_con.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 500,
+        "nombre": "Facturas Alumnos",
+        "opcion_padre": 23,
+        "link": "reenvio_factura_al.aspx",
+        "orden": 1,
+        "sistema": "u"
+    },
+    {
+        "codigo": 2605,
+        "nombre": "Periodos de Evaluacion",
+        "opcion_padre": 2600,
+        "link": "eperiodos.aspx",
+        "orden": 1,
+        "sistema": "F"
+    },
+    {
+        "codigo": 9089,
+        "nombre": "Períodos de Depreciación",
+        "opcion_padre": 9086,
+        "link": "AFIPeriodosDepreciacion.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9104,
+        "nombre": "Medidas",
+        "opcion_padre": 9087,
+        "link": "unidades_medidas.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9120,
+        "nombre": "Tipos de Proveedor",
+        "opcion_padre": 9088,
+        "link": "tipos_pro.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9134,
+        "nombre": "Conciliacion Bancaria",
+        "opcion_padre": 9132,
+        "link": "cbancaria.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9137,
+        "nombre": "Periodos y Versiones",
+        "opcion_padre": 9133,
+        "link": "PRE_Presupuesto.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9170,
+        "nombre": "Correcion DTE",
+        "opcion_padre": 9169,
+        "link": "correcion_dte.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9175,
+        "nombre": "Cheques S/Referencia",
+        "opcion_padre": 9174,
+        "link": "partidas_util_cheque.aspx",
+        "orden": 1,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9180,
+        "nombre": "Proceso Nuevo Ingreso",
+        "opcion_padre": 9181,
+        "link": "estudiante_pro_ni",
+        "orden": 1,
+        "sistema": "R"
+    },
+    {
+        "codigo": 9184,
+        "nombre": "Proceso Nuevo Ingreso",
+        "opcion_padre": 9183,
+        "link": "estudiante_pro_ni",
+        "orden": 1,
+        "sistema": "AC"
+    },
+    {
+        "codigo": 21,
+        "nombre": "Cambios de Estado",
+        "opcion_padre": 22,
+        "link": "aalumno.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 29,
+        "nombre": "Ponderaciones por Materia",
+        "opcion_padre": 24,
+        "link": "pond_materia.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 46,
+        "nombre": "Dinamicos",
+        "opcion_padre": 43,
+        "link": "excel_conta.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 47,
+        "nombre": "Reportes",
+        "opcion_padre": 6,
+        "link": "logo.html",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 50,
+        "nombre": "Ciclos",
+        "opcion_padre": 31,
+        "link": "ciclos.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 53,
+        "nombre": "Tipos de Movimiento",
+        "opcion_padre": 52,
+        "link": "tmovimientos.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 55,
+        "nombre": "Cuota por Alumno",
+        "opcion_padre": 139,
+        "link": "alcuotas.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 64,
+        "nombre": "Requisitos de Ingreso",
+        "opcion_padre": 353,
+        "link": "documentos.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 68,
+        "nombre": "Facturación Alumno",
+        "opcion_padre": 276,
+        "link": "reciboNew.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 69,
+        "nombre": "Roles",
+        "opcion_padre": 5,
+        "link": "roles.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 75,
+        "nombre": "Dinamicos",
+        "opcion_padre": 73,
+        "link": "excel_pg.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 86,
+        "nombre": "Expedientes de Personal",
+        "opcion_padre": 4,
+        "link": "logo.html",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 91,
+        "nombre": "Parentescos",
+        "opcion_padre": 86,
+        "link": "parentesco.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 95,
+        "nombre": "Planillas",
+        "opcion_padre": 88,
+        "link": "planilla.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 100,
+        "nombre": "Tipos de Incapacidad",
+        "opcion_padre": 87,
+        "link": "tipos_incapacidad.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 114,
+        "nombre": "Parametros Generales",
+        "opcion_padre": 85,
+        "link": "pargen.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 118,
+        "nombre": "Registro Alumnos",
+        "opcion_padre": 347,
+        "link": "ralumnos.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 123,
+        "nombre": "MINED",
+        "opcion_padre": 47,
+        "link": "mined.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 136,
+        "nombre": "Constancias",
+        "opcion_padre": 30,
+        "link": "constancias.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 141,
+        "nombre": "Alumnos de Diplomados",
+        "opcion_padre": 143,
+        "link": "personasdip.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 283,
+        "nombre": "Becas/Promociones",
+        "opcion_padre": 1,
+        "link": "logo.html",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 287,
+        "nombre": "Becas",
+        "opcion_padre": 283,
+        "link": "becas.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 293,
+        "nombre": "Asignacion de Proyectos",
+        "opcion_padre": 291,
+        "link": "Asig_proy.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 347,
+        "nombre": "Nuevo Ingreso",
+        "opcion_padre": 332,
+        "link": "logo.html",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 361,
+        "nombre": "Avisos a Caja",
+        "opcion_padre": 455,
+        "link": "avisos.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 455,
+        "nombre": "Cuenta x Cobrar",
+        "opcion_padre": 2,
+        "link": "logo.html",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9090,
+        "nombre": "Param. Depreciación Activos",
+        "opcion_padre": 9086,
+        "link": "AFIParametrosDepreciacion.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9105,
+        "nombre": "Tipos de Movimientos",
+        "opcion_padre": 9087,
+        "link": "tipoMovInventario.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9121,
+        "nombre": "Proveedores",
+        "opcion_padre": 9088,
+        "link": "proveedor.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9135,
+        "nombre": "Credito Fiscal Proporcional",
+        "opcion_padre": 9132,
+        "link": "cuadro_prop.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9138,
+        "nombre": "Copiar Datos",
+        "opcion_padre": 9133,
+        "link": "PRE_CopiaDatos.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9176,
+        "nombre": "Conf. Legal Contable",
+        "opcion_padre": 9174,
+        "link": "configuracion_contable.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9177,
+        "nombre": "Pagos Online",
+        "opcion_padre": 276,
+        "link": "pago_online.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9179,
+        "nombre": "Tipo Compra ",
+        "opcion_padre": 9088,
+        "link": "tipo_compra.aspx",
+        "orden": 2,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9181,
+        "nombre": "Nuevo Ingreso",
+        "opcion_padre": 332,
+        "link": "logo.html",
+        "orden": 2,
+        "sistema": "R"
+    },
+    {
+        "codigo": 9183,
+        "nombre": "Nuevo Ingreso",
+        "opcion_padre": 9182,
+        "link": "logo.html",
+        "orden": 2,
+        "sistema": "AC"
+    },
+    {
+        "codigo": 10,
+        "nombre": "Autorizacion de Materias",
+        "opcion_padre": 31,
+        "link": "amaterias.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 19,
+        "nombre": "Regionales",
+        "opcion_padre": 71,
+        "link": "regionales.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 35,
+        "nombre": "Tipos de Partida",
+        "opcion_padre": 3,
+        "link": "tipos_par.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 44,
+        "nombre": "Registro",
+        "opcion_padre": 24,
+        "link": "notalumn.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 49,
+        "nombre": "Dinamicos",
+        "opcion_padre": 47,
+        "link": "excel_log.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 56,
+        "nombre": "Fechas Limite",
+        "opcion_padre": 139,
+        "link": "flimite.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 63,
+        "nombre": "Bancos",
+        "opcion_padre": 52,
+        "link": "bancos.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 70,
+        "nombre": "Accesos",
+        "opcion_padre": 5,
+        "link": "accesos.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 78,
+        "nombre": "Centros de Costo",
+        "opcion_padre": 85,
+        "link": "centro_costo.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 87,
+        "nombre": "Acciones de Personal",
+        "opcion_padre": 4,
+        "link": "logo.html",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 92,
+        "nombre": "AFP's",
+        "opcion_padre": 86,
+        "link": "afps.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 96,
+        "nombre": "Tipos de Ingreso",
+        "opcion_padre": 88,
+        "link": "ingresos.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 102,
+        "nombre": "Tiempos no Trabajados",
+        "opcion_padre": 87,
+        "link": "tiempos_no_tra.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 112,
+        "nombre": "Prestaciones",
+        "opcion_padre": 86,
+        "link": "prestaciones.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 144,
+        "nombre": "Colectores de Notas",
+        "opcion_padre": 30,
+        "link": "colector.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 147,
+        "nombre": "Clientes",
+        "opcion_padre": 52,
+        "link": "clientes.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 149,
+        "nombre": "Facturación Clientes",
+        "opcion_padre": 276,
+        "link": "facturaNew.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 276,
+        "nombre": "Colecturia",
+        "opcion_padre": 2,
+        "link": "logo.html",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 285,
+        "nombre": "Horas Comunitarias",
+        "opcion_padre": 283,
+        "link": "horas_com.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 291,
+        "nombre": "Proyección Social",
+        "opcion_padre": 1,
+        "link": "logo.html",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 315,
+        "nombre": "Carreras Potenciales",
+        "opcion_padre": 353,
+        "link": "carreras_pot.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 458,
+        "nombre": "Tipos de Movimiento",
+        "opcion_padre": 455,
+        "link": "tiposdebito.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 482,
+        "nombre": "Colegios Visitados",
+        "opcion_padre": 347,
+        "link": "col_visit.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 502,
+        "nombre": "Facturas",
+        "opcion_padre": 23,
+        "link": "reenvio_factura.aspx",
+        "orden": 3,
+        "sistema": "u"
+    },
+    {
+        "codigo": 2607,
+        "nombre": "Niveles",
+        "opcion_padre": 2600,
+        "link": "eniveles.aspx",
+        "orden": 3,
+        "sistema": "F"
+    },
+    {
+        "codigo": 9091,
+        "nombre": "Formas de Financiamiento",
+        "opcion_padre": 9086,
+        "link": "AFIFormasFinanciamiento.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9106,
+        "nombre": "Campus",
+        "opcion_padre": 9087,
+        "link": "campus.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9122,
+        "nombre": "Cotizaciones",
+        "opcion_padre": 9088,
+        "link": "cotizaciones.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9139,
+        "nombre": "Catalogo de Cuentas",
+        "opcion_padre": 9133,
+        "link": "PRE_Cuentas.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9141,
+        "nombre": "Libro de Compras",
+        "opcion_padre": 9132,
+        "link": "lcompras.aspx",
+        "orden": 3,
+        "sistema": "U"
+    },
+    {
+        "codigo": 36,
+        "nombre": "Periodos Contables",
+        "opcion_padre": 3,
+        "link": "periodos.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 51,
+        "nombre": "Concesion de Equivalencia",
+        "opcion_padre": 22,
+        "link": "alumequi.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 58,
+        "nombre": "Talonarios",
+        "opcion_padre": 139,
+        "link": "talonario.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 59,
+        "nombre": "Reportes",
+        "opcion_padre": 2,
+        "link": "logo.html",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 79,
+        "nombre": "Empleados",
+        "opcion_padre": 86,
+        "link": "empleados.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 81,
+        "nombre": "Tipos de Puesto",
+        "opcion_padre": 85,
+        "link": "tpuesto.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 88,
+        "nombre": "Salarios",
+        "opcion_padre": 4,
+        "link": "logo.html",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 97,
+        "nombre": "Tipos de Descuento",
+        "opcion_padre": 88,
+        "link": "descuentos.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 115,
+        "nombre": "Parametros de Incapacidad",
+        "opcion_padre": 87,
+        "link": "parametros_isss.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 119,
+        "nombre": "Tipos de Horario",
+        "opcion_padre": 31,
+        "link": "mangrupos.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 121,
+        "nombre": "Remesas",
+        "opcion_padre": 276,
+        "link": "remesas.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 139,
+        "nombre": "Talonarios",
+        "opcion_padre": 1,
+        "link": "logo.html",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 145,
+        "nombre": "Estadisticas",
+        "opcion_padre": 30,
+        "link": "estadisticas.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 150,
+        "nombre": "Prorrogas",
+        "opcion_padre": 52,
+        "link": "prorrogas.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 151,
+        "nombre": "Exoneraciones",
+        "opcion_padre": 52,
+        "link": "exoneraciones.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 182,
+        "nombre": "Reportes",
+        "opcion_padre": 5,
+        "link": "manrep.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 274,
+        "nombre": "Habilidades",
+        "opcion_padre": 71,
+        "link": "habilidades.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 286,
+        "nombre": "Ficha de Resultados",
+        "opcion_padre": 283,
+        "link": "ficha_beca.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 350,
+        "nombre": "Reportes",
+        "opcion_padre": 332,
+        "link": "logo.html",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 412,
+        "nombre": "Departamentos",
+        "opcion_padre": 353,
+        "link": "pgdepartamentos.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 479,
+        "nombre": "Admision",
+        "opcion_padre": 347,
+        "link": "ralumnos_ni.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 2608,
+        "nombre": "Cualitativos",
+        "opcion_padre": 2600,
+        "link": "ecualitativos.aspx",
+        "orden": 4,
+        "sistema": "F"
+    },
+    {
+        "codigo": 9092,
+        "nombre": "Causas de Baja",
+        "opcion_padre": 9086,
+        "link": "AFICausasBaja.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9107,
+        "nombre": "Almacen",
+        "opcion_padre": 9087,
+        "link": "bodegas.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9123,
+        "nombre": "Ordenes de Compra",
+        "opcion_padre": 9088,
+        "link": "compras.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9136,
+        "nombre": "Reportes",
+        "opcion_padre": 9132,
+        "link": "llamarep_ban.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9140,
+        "nombre": "Presupuesto General",
+        "opcion_padre": 9133,
+        "link": "PRE_PREGeneral.aspx",
+        "orden": 4,
+        "sistema": "U"
+    },
+    {
+        "codigo": 18,
+        "nombre": "Facultades",
+        "opcion_padre": 71,
+        "link": "facultades.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 37,
+        "nombre": "Catalogo de Cuentas",
+        "opcion_padre": 3,
+        "link": "cuentas.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 57,
+        "nombre": "Periodos de Inscripcion",
+        "opcion_padre": 22,
+        "link": "per_inscripcion.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 62,
+        "nombre": "Mensualidades",
+        "opcion_padre": 139,
+        "link": "precibos.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 89,
+        "nombre": "Reportes",
+        "opcion_padre": 4,
+        "link": "logo.html",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 99,
+        "nombre": "Tipos de Hora Extra",
+        "opcion_padre": 88,
+        "link": "tipo_extra.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 120,
+        "nombre": "Horarios",
+        "opcion_padre": 31,
+        "link": "manhorarios.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 138,
+        "nombre": "Regulares Iregulares",
+        "opcion_padre": 22,
+        "link": "reg_ireg.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 143,
+        "nombre": "Cursos/Diplomados",
+        "opcion_padre": 1,
+        "link": "logo.html",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 161,
+        "nombre": "Alumnos x Cliente",
+        "opcion_padre": 52,
+        "link": "alumnos_cliente.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 173,
+        "nombre": "Funciones de Puestos",
+        "opcion_padre": 85,
+        "link": "Funciones.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 179,
+        "nombre": "Parametros Aguinaldo",
+        "opcion_padre": 87,
+        "link": "parametrosAguinaldo.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 295,
+        "nombre": "Graficos",
+        "opcion_padre": 30,
+        "link": "graficas.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 356,
+        "nombre": "Reportes por Modulo",
+        "opcion_padre": 5,
+        "link": "ManRep_Mod.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 362,
+        "nombre": "Datos Cartera y Cobro",
+        "opcion_padre": 455,
+        "link": "cargos_saldo.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 377,
+        "nombre": "Consulta de Recibos x Recibo",
+        "opcion_padre": 276,
+        "link": "cfacturas.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 413,
+        "nombre": "Municipios",
+        "opcion_padre": 353,
+        "link": "pgmunicipios.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 2609,
+        "nombre": "Instrumento de Eval. Docente",
+        "opcion_padre": 2600,
+        "link": "efactores.aspx",
+        "orden": 5,
+        "sistema": "F"
+    },
+    {
+        "codigo": 9093,
+        "nombre": "Area",
+        "opcion_padre": 9086,
+        "link": "AFILocalizaciones.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9108,
+        "nombre": "Estantes",
+        "opcion_padre": 9087,
+        "link": "estantes.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9124,
+        "nombre": "Orden de Compra S/Cotización",
+        "opcion_padre": 9088,
+        "link": "ordcomsc.aspx",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9169,
+        "nombre": "Facturacion Electronica",
+        "opcion_padre": 2,
+        "link": "logo.html",
+        "orden": 5,
+        "sistema": "U"
+    },
+    {
+        "codigo": 8,
+        "nombre": "Dinamicos",
+        "opcion_padre": 30,
+        "link": "excel.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 16,
+        "nombre": "Carreras",
+        "opcion_padre": 71,
+        "link": "carreras.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 24,
+        "nombre": "Notas",
+        "opcion_padre": 1,
+        "link": "logo.html",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 38,
+        "nombre": "Partidas Contables",
+        "opcion_padre": 3,
+        "link": "partidas.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 101,
+        "nombre": "Tipos de Prestamo",
+        "opcion_padre": 88,
+        "link": "tipo_prestamo.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 137,
+        "nombre": "Orden de Pago",
+        "opcion_padre": 22,
+        "link": "opago.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 142,
+        "nombre": "Rotaciones de Hospital",
+        "opcion_padre": 31,
+        "link": "rotaciones.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 174,
+        "nombre": "Tipos de Requisitos",
+        "opcion_padre": 85,
+        "link": "TipoRequisito.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 183,
+        "nombre": "Menus",
+        "opcion_padre": 5,
+        "link": "manmenu.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 185,
+        "nombre": "Tipos de  Movimientos",
+        "opcion_padre": 87,
+        "link": "tipos_movPla.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 187,
+        "nombre": "Instituciones",
+        "opcion_padre": 86,
+        "link": "instituciones.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 273,
+        "nombre": "Instituciones",
+        "opcion_padre": 353,
+        "link": "instituciones_rec.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 335,
+        "nombre": "Alumnos",
+        "opcion_padre": 347,
+        "link": "singreso_ni.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 378,
+        "nombre": "Consulta de Recibos x Alumno",
+        "opcion_padre": 276,
+        "link": "cfacturas_c.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 457,
+        "nombre": "Reportes",
+        "opcion_padre": 455,
+        "link": "llamarep_car.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 480,
+        "nombre": "Tasas",
+        "opcion_padre": 30,
+        "link": "tasas.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 2611,
+        "nombre": "Instrumento de Eval. Alumnos",
+        "opcion_padre": 2600,
+        "link": "edfactores.aspx",
+        "orden": 6,
+        "sistema": "F"
+    },
+    {
+        "codigo": 9084,
+        "nombre": "Restricciones Portal",
+        "opcion_padre": 139,
+        "link": "portal_estado.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9094,
+        "nombre": "Tipos de Activos",
+        "opcion_padre": 9086,
+        "link": "AFITiposActivos.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9109,
+        "nombre": "Familias",
+        "opcion_padre": 9087,
+        "link": "familias.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9161,
+        "nombre": "Tipos de Promoción",
+        "opcion_padre": 283,
+        "link": "tipos_promocion.aspx",
+        "orden": 6,
+        "sistema": "U"
+    },
+    {
+        "codigo": 17,
+        "nombre": "Materias",
+        "opcion_padre": 71,
+        "link": "materias.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 26,
+        "nombre": "Inscripciones",
+        "opcion_padre": 22,
+        "link": "incontinuo.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 30,
+        "nombre": "Reportes",
+        "opcion_padre": 1,
+        "link": "logo.html",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 42,
+        "nombre": "Emision de Cheques",
+        "opcion_padre": 3,
+        "link": "cheques.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 82,
+        "nombre": "Puestos",
+        "opcion_padre": 85,
+        "link": "puesto.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 93,
+        "nombre": "Renta",
+        "opcion_padre": 88,
+        "link": "isr.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 105,
+        "nombre": "Otros Ingresos",
+        "opcion_padre": 88,
+        "link": "oingresos.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 177,
+        "nombre": "Movimientos de  Planilla",
+        "opcion_padre": 87,
+        "link": "MovimientoAccionPla.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 197,
+        "nombre": "Anulación de Cheques",
+        "opcion_padre": 3,
+        "link": "anula_cheques.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 313,
+        "nombre": "Universidades Externas",
+        "opcion_padre": 353,
+        "link": "universidades_ext.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 338,
+        "nombre": "Inscripciones",
+        "opcion_padre": 347,
+        "link": "incontinuo.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 418,
+        "nombre": "Notas por Alumno",
+        "opcion_padre": 24,
+        "link": "canotas.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 459,
+        "nombre": "Consulta Recibos x Cliente",
+        "opcion_padre": 276,
+        "link": "cfacturas_cliente.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 483,
+        "nombre": "Docentes",
+        "opcion_padre": 31,
+        "link": "empleados_pl.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9085,
+        "nombre": "Materias con Pago de Lab.",
+        "opcion_padre": 139,
+        "link": "amateriasg.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9095,
+        "nombre": "Activos Fijos",
+        "opcion_padre": 9086,
+        "link": "AFIActivos.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9110,
+        "nombre": "Sub Familias",
+        "opcion_padre": 9087,
+        "link": "subfamilias.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9126,
+        "nombre": "Autorización Orden de Compra",
+        "opcion_padre": 9088,
+        "link": "autcompras.aspx",
+        "orden": 7,
+        "sistema": "U"
+    },
+    {
+        "codigo": 15,
+        "nombre": "Planes",
+        "opcion_padre": 71,
+        "link": "planes.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 23,
+        "nombre": "Prueba",
+        "opcion_padre": 1,
+        "link": "logo2.html",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 39,
+        "nombre": "Mayorizacion de Partidas",
+        "opcion_padre": 3,
+        "link": "maypar.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 83,
+        "nombre": "Plazas",
+        "opcion_padre": 85,
+        "link": "plazas.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 84,
+        "nombre": "Contratacion",
+        "opcion_padre": 86,
+        "link": "contratacion.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 106,
+        "nombre": "Otros Descuentos",
+        "opcion_padre": 88,
+        "link": "odescuentos.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 176,
+        "nombre": "Incremento de Planilla",
+        "opcion_padre": 87,
+        "link": "IncrementoPla.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 307,
+        "nombre": "Cambio de Contraseña",
+        "opcion_padre": 5,
+        "link": "cpwd.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 314,
+        "nombre": "Carreras Externas",
+        "opcion_padre": 353,
+        "link": "carreras_ext.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 348,
+        "nombre": "Consulta de Saldos",
+        "opcion_padre": 347,
+        "link": "cestado_cuenta.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 471,
+        "nombre": "Cosulta Recibos Cliente x Recibo",
+        "opcion_padre": 276,
+        "link": "cfacturas_cliente_c.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9096,
+        "nombre": "Baja de Activos",
+        "opcion_padre": 9086,
+        "link": "AFIEstadoActivos.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9111,
+        "nombre": "Tipos de Productos",
+        "opcion_padre": 9087,
+        "link": "tiposProductos.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9127,
+        "nombre": "Quedan",
+        "opcion_padre": 9088,
+        "link": "quedan.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9155,
+        "nombre": "Talonarios Entregados",
+        "opcion_padre": 139,
+        "link": "consulta_ara2.aspx",
+        "orden": 8,
+        "sistema": "U"
+    },
+    {
+        "codigo": 14,
+        "nombre": "Requisitos",
+        "opcion_padre": 71,
+        "link": "requisitos.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 40,
+        "nombre": "Desmayorizacion de Partidas",
+        "opcion_padre": 3,
+        "link": "despar.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 65,
+        "nombre": "Adicion de Materias",
+        "opcion_padre": 22,
+        "link": "admaterias.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 107,
+        "nombre": "Horas Extras",
+        "opcion_padre": 88,
+        "link": "extras.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 175,
+        "nombre": "Clase por Docente",
+        "opcion_padre": 87,
+        "link": "ClaseXDocente.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 193,
+        "nombre": "Comprobantes",
+        "opcion_padre": 276,
+        "link": "comp_donacion.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 318,
+        "nombre": "Titulos Educacion Media",
+        "opcion_padre": 353,
+        "link": "titulos.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 349,
+        "nombre": "Consulta de Notas",
+        "opcion_padre": 347,
+        "link": "consnotas.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 2613,
+        "nombre": "Asignacion Evaluadores",
+        "opcion_padre": 2600,
+        "link": "easigeval.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9112,
+        "nombre": "Productos",
+        "opcion_padre": 9087,
+        "link": "productos.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9128,
+        "nombre": "Tipos de Caja Chica",
+        "opcion_padre": 9088,
+        "link": "tipocchica.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9147,
+        "nombre": "Activos de Baja",
+        "opcion_padre": 9086,
+        "link": "AfiActivosdeBaja.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9154,
+        "nombre": "Titulo Academico",
+        "opcion_padre": 86,
+        "link": "TituloAcademico.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9178,
+        "nombre": "Comprobante Distribuido",
+        "opcion_padre": 276,
+        "link": "comp_donacion_distro.aspx",
+        "orden": 9,
+        "sistema": "U"
+    },
+    {
+        "codigo": 41,
+        "nombre": "Actualizacion del Periodo",
+        "opcion_padre": 3,
+        "link": "cierre.aspx",
+        "orden": 10,
+        "sistema": "U"
+    },
+    {
+        "codigo": 66,
+        "nombre": "Retiro de Materias",
+        "opcion_padre": 22,
+        "link": "rematerias.aspx",
+        "orden": 10,
+        "sistema": "U"
+    },
+    {
+        "codigo": 72,
+        "nombre": "Equivalencias de Planes",
+        "opcion_padre": 71,
+        "link": "aequivalencia.aspx",
+        "orden": 10,
+        "sistema": "U"
+    },
+    {
+        "codigo": 108,
+        "nombre": "Prestamos",
+        "opcion_padre": 88,
+        "link": "prestamos.aspx",
+        "orden": 10,
+        "sistema": "U"
+    },
+    {
+        "codigo": 191,
+        "nombre": "Distribucion de Remesa",
+        "opcion_padre": 276,
+        "link": "remesas_x_cuenta.aspx",
+        "orden": 10,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9097,
+        "nombre": "Generacion Masiva de Activos",
+        "opcion_padre": 9086,
+        "link": "AFIGeneracionFormaActivos.aspx",
+        "orden": 10,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9099,
+        "nombre": "Asignación de Activos",
+        "opcion_padre": 9086,
+        "link": "AFIAsignacionActivos.aspx",
+        "orden": 10,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9113,
+        "nombre": "Tipos de Requisición",
+        "opcion_padre": 9087,
+        "link": "tporequisicion.aspx",
+        "orden": 10,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9149,
+        "nombre": "Incapacidades",
+        "opcion_padre": 87,
+        "link": "pla_ixe_incap_empleado.aspx",
+        "orden": 10,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9158,
+        "nombre": "Asignar Docentes a Materias",
+        "opcion_padre": 2600,
+        "link": "asigdoc.aspx",
+        "orden": 10,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9162,
+        "nombre": "Promociones",
+        "opcion_padre": 283,
+        "link": "promocion.aspx",
+        "orden": 10,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9167,
+        "nombre": "Factura Sujeto Excluido",
+        "opcion_padre": 3,
+        "link": "cchica.aspx",
+        "orden": 10,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9168,
+        "nombre": "Comprobante Retencion",
+        "opcion_padre": 3,
+        "link": "comprobante_retencion.aspx",
+        "orden": 10,
+        "sistema": "U"
+    },
+    {
+        "codigo": 113,
+        "nombre": "Tipos de Agrupador",
+        "opcion_padre": 88,
+        "link": "tagrupador.aspx",
+        "orden": 11,
+        "sistema": "U"
+    },
+    {
+        "codigo": 133,
+        "nombre": "Cambio Horarios",
+        "opcion_padre": 22,
+        "link": "chorarios.aspx",
+        "orden": 11,
+        "sistema": "U"
+    },
+    {
+        "codigo": 188,
+        "nombre": "Partida Colecturia",
+        "opcion_padre": 3,
+        "link": "int_col_conta.aspx",
+        "orden": 11,
+        "sistema": "U"
+    },
+    {
+        "codigo": 192,
+        "nombre": "Generacion Factura Diaria",
+        "opcion_padre": 276,
+        "link": "genfac.aspx",
+        "orden": 11,
+        "sistema": "U"
+    },
+    {
+        "codigo": 474,
+        "nombre": "Tipos de Ciclo",
+        "opcion_padre": 71,
+        "link": "tiposciclo.aspx",
+        "orden": 11,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9082,
+        "nombre": "Auditoria",
+        "opcion_padre": 5,
+        "link": "secauditoria.aspx",
+        "orden": 11,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9098,
+        "nombre": "Traspaso de Activos",
+        "opcion_padre": 9086,
+        "link": "AFITraspasoActivos.aspx",
+        "orden": 11,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9114,
+        "nombre": "Hoja de Requisicion",
+        "opcion_padre": 9087,
+        "link": "HojaRequision.aspx",
+        "orden": 11,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9130,
+        "nombre": "Cuenta x Pagar",
+        "opcion_padre": 9088,
+        "link": "cuenta_x_cobrar.aspx",
+        "orden": 11,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9144,
+        "nombre": "Carga Pagos Banco",
+        "opcion_padre": 276,
+        "link": "carga_bancos.aspx",
+        "orden": 11,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9150,
+        "nombre": "Motivos de Retiro",
+        "opcion_padre": 87,
+        "link": "pla_liqcatretiro.aspx",
+        "orden": 11,
+        "sistema": "U"
+    },
+    {
+        "codigo": 67,
+        "nombre": "Retiro de Ciclo",
+        "opcion_padre": 22,
+        "link": "reciclo.aspx",
+        "orden": 12,
+        "sistema": "U"
+    },
+    {
+        "codigo": 109,
+        "nombre": "Generacion de Planillas",
+        "opcion_padre": 88,
+        "link": "genpla.aspx",
+        "orden": 12,
+        "sistema": "U"
+    },
+    {
+        "codigo": 146,
+        "nombre": "Record Academico",
+        "opcion_padre": 22,
+        "link": "mrecord.aspx",
+        "orden": 12,
+        "sistema": "U"
+    },
+    {
+        "codigo": 186,
+        "nombre": "Interfaz Contable",
+        "opcion_padre": 276,
+        "link": "int_col_conta.aspx",
+        "orden": 12,
+        "sistema": "U"
+    },
+    {
+        "codigo": 196,
+        "nombre": "Partida planilla",
+        "opcion_padre": 3,
+        "link": "int_planilla_conta.aspx",
+        "orden": 12,
+        "sistema": "U"
+    },
+    {
+        "codigo": 323,
+        "nombre": "Actualizacion Materias cursadas",
+        "opcion_padre": 71,
+        "link": "actualiza_materias.aspx",
+        "orden": 12,
+        "sistema": "U"
+    },
+    {
+        "codigo": 382,
+        "nombre": "Medios",
+        "opcion_padre": 353,
+        "link": "medios.aspx",
+        "orden": 12,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9100,
+        "nombre": "Depreciacion Activos",
+        "opcion_padre": 9086,
+        "link": "AFIDepreciacionActivo.aspx",
+        "orden": 12,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9115,
+        "nombre": "Autorizar Hoja de Requisicion",
+        "opcion_padre": 9087,
+        "link": "AutHojaReq.aspx",
+        "orden": 12,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9131,
+        "nombre": "Reportes",
+        "opcion_padre": 9088,
+        "link": "llamarep_com.aspx",
+        "orden": 12,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9151,
+        "nombre": "Retiro de Empleados",
+        "opcion_padre": 87,
+        "link": "pla_liqempleado.aspx",
+        "orden": 12,
+        "sistema": "U"
+    },
+    {
+        "codigo": 73,
+        "nombre": "Reportes",
+        "opcion_padre": 71,
+        "link": "logo.html",
+        "orden": 13,
+        "sistema": "U"
+    },
+    {
+        "codigo": 76,
+        "nombre": "Cambio de Carrera",
+        "opcion_padre": 22,
+        "link": "ccarrera.aspx",
+        "orden": 13,
+        "sistema": "U"
+    },
+    {
+        "codigo": 110,
+        "nombre": "Revision de Planillas",
+        "opcion_padre": 88,
+        "link": "revpla.aspx",
+        "orden": 13,
+        "sistema": "U"
+    },
+    {
+        "codigo": 476,
+        "nombre": "Estado de Cuenta",
+        "opcion_padre": 276,
+        "link": "cestado_cuenta.aspx",
+        "orden": 13,
+        "sistema": "U"
+    },
+    {
+        "codigo": 477,
+        "nombre": "Bachilleratos",
+        "opcion_padre": 353,
+        "link": "tipo_titulo.aspx",
+        "orden": 13,
+        "sistema": "U"
+    },
+    {
+        "codigo": 2616,
+        "nombre": "Reportes",
+        "opcion_padre": 2600,
+        "link": "llamarep_e360.aspx",
+        "orden": 13,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9101,
+        "nombre": "Salidas por Reparacion",
+        "opcion_padre": 9086,
+        "link": "AFISalidasReparacion.aspx",
+        "orden": 13,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9116,
+        "nombre": "Entrada a Inventario",
+        "opcion_padre": 9087,
+        "link": "EntradaInv.aspx",
+        "orden": 13,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9145,
+        "nombre": "Partida Caja Chica",
+        "opcion_padre": 3,
+        "link": "int_cch_conta.aspx",
+        "orden": 13,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9152,
+        "nombre": "Genera Periodo Vacación",
+        "opcion_padre": 87,
+        "link": "pla_vacacion.aspx",
+        "orden": 13,
+        "sistema": "U"
+    },
+    {
+        "codigo": 111,
+        "nombre": "Autorizacion de Planillas",
+        "opcion_padre": 88,
+        "link": "autpla.aspx",
+        "orden": 14,
+        "sistema": "U"
+    },
+    {
+        "codigo": 134,
+        "nombre": "Egresados y Graduados",
+        "opcion_padre": 22,
+        "link": "egresados.aspx",
+        "orden": 14,
+        "sistema": "U"
+    },
+    {
+        "codigo": 478,
+        "nombre": "Habilidades",
+        "opcion_padre": 353,
+        "link": "habilidades.aspx",
+        "orden": 14,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9102,
+        "nombre": "Cierre Mes",
+        "opcion_padre": 9086,
+        "link": "Aficierremes.aspx",
+        "orden": 14,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9117,
+        "nombre": "Salidas de Inventario",
+        "opcion_padre": 9087,
+        "link": "salidaprd.aspx",
+        "orden": 14,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9146,
+        "nombre": "Partida Inventarios",
+        "opcion_padre": 3,
+        "link": "int_inv_conta.aspx",
+        "orden": 14,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9153,
+        "nombre": "Consulta Vacaciones",
+        "opcion_padre": 87,
+        "link": "pla_detvacacion.aspx",
+        "orden": 14,
+        "sistema": "U"
+    },
+    {
+        "codigo": 135,
+        "nombre": "Materias Autofinanciadas",
+        "opcion_padre": 22,
+        "link": "mfinanciada.aspx",
+        "orden": 15,
+        "sistema": "U"
+    },
+    {
+        "codigo": 282,
+        "nombre": "Equivalencias Internas",
+        "opcion_padre": 22,
+        "link": "alumequi_int.aspx",
+        "orden": 15,
+        "sistema": "U"
+    },
+    {
+        "codigo": 3296,
+        "nombre": "Carga Pagos Bancos NPE",
+        "opcion_padre": 276,
+        "link": "ImportExport.aspx",
+        "orden": 15,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9103,
+        "nombre": "Reportes",
+        "opcion_padre": 9086,
+        "link": "llamarep_afi.aspx",
+        "orden": 15,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9118,
+        "nombre": "Movimientos",
+        "opcion_padre": 9087,
+        "link": "mov_inv.aspx",
+        "orden": 15,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9142,
+        "nombre": "Promociones",
+        "opcion_padre": 353,
+        "link": "promociones.aspx",
+        "orden": 15,
+        "sistema": "U"
+    },
+    {
+        "codigo": 194,
+        "nombre": "Cambios de Grup Masivo",
+        "opcion_padre": 22,
+        "link": "cgrupom.aspx",
+        "orden": 16,
+        "sistema": "U"
+    },
+    {
+        "codigo": 296,
+        "nombre": "Consulta de Notas",
+        "opcion_padre": 22,
+        "link": "consnotas.aspx",
+        "orden": 16,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9143,
+        "nombre": "Entrada de Activos",
+        "opcion_padre": 9087,
+        "link": "EntradaActFijo.aspx",
+        "orden": 16,
+        "sistema": "U"
+    },
+    {
+        "codigo": 415,
+        "nombre": "Estado de cuenta",
+        "opcion_padre": 22,
+        "link": "cestado_cuenta.aspx",
+        "orden": 17,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9119,
+        "nombre": "Reportes",
+        "opcion_padre": 9087,
+        "link": "llamarep_inv.aspx",
+        "orden": 17,
+        "sistema": "U"
+    },
+    {
+        "codigo": 481,
+        "nombre": "Tasas de Graduacion",
+        "opcion_padre": 22,
+        "link": "tasa_graduacion.aspx",
+        "orden": 18,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9156,
+        "nombre": "Biblioteca",
+        "opcion_padre": 22,
+        "link": "biblioteca.aspx",
+        "orden": 19,
+        "sistema": "U"
+    },
+    {
+        "codigo": 195,
+        "nombre": "Cuentas por Plaza",
+        "opcion_padre": 85,
+        "link": "plazas_cuentas.aspx",
+        "orden": 20,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9148,
+        "nombre": "Partida Activo Fijo",
+        "opcion_padre": 3,
+        "link": "int_acf_conta.aspx",
+        "orden": 20,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9157,
+        "nombre": "Carga Biblioteca",
+        "opcion_padre": 22,
+        "link": "carga_biblioteca.aspx",
+        "orden": 20,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9163,
+        "nombre": "Facturación Electrónica",
+        "opcion_padre": 276,
+        "link": "facturacion_electronica.aspx",
+        "orden": 20,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9171,
+        "nombre": "Reenvio Factura",
+        "opcion_padre": 276,
+        "link": "RVfacturacion_electronica.aspx",
+        "orden": 20,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9173,
+        "nombre": "creacion masiva",
+        "opcion_padre": 276,
+        "link": "envioBulk.aspx",
+        "orden": 20,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9083,
+        "nombre": "Carga Partidas",
+        "opcion_padre": 3,
+        "link": "carga_partidas.aspx",
+        "orden": 21,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9164,
+        "nombre": "Notas de Credito",
+        "opcion_padre": 276,
+        "link": "notas_credito.aspx",
+        "orden": 21,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9165,
+        "nombre": "Notas de Debito",
+        "opcion_padre": 276,
+        "link": "notas_debito.aspx",
+        "orden": 21,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9166,
+        "nombre": "Facturación Electrónica Pago en Linea / Pago en Banco",
+        "opcion_padre": 276,
+        "link": "facturacion_electronica_pago_linea.aspx",
+        "orden": 21,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9174,
+        "nombre": "Utilidades",
+        "opcion_padre": 3,
+        "link": "logo.html",
+        "orden": 25,
+        "sistema": "U"
+    },
+    {
+        "codigo": 43,
+        "nombre": "Reportes",
+        "opcion_padre": 3,
+        "link": "logo.html",
+        "orden": 26,
+        "sistema": "U"
+    },
+    {
+        "codigo": 9160,
+        "nombre": "Reportes",
+        "opcion_padre": 291,
+        "link": "llamarep_ser.aspx",
+        "orden": 99,
+        "sistema": "U"
+    }
+]

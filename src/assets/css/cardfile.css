@@ -1,0 +1,289 @@
+/* ============================================
+   ESTILOS PERSONALIZADOS PARA CARD FILE VIEW
+   ============================================ */
+
+/* Animaciones suaves para transiciones */
+.transition-all {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Efecto hover en cards */
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Zona de drag & drop */
+.border-dashed {
+  border-style: dashed !important;
+}
+
+.drag-active {
+  border-color: var(--bs-primary) !important;
+  background-color: rgba(var(--bs-primary-rgb), 0.1) !important;
+}
+
+/* Animación para el archivo cargado */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.file-loaded {
+  animation: fadeInUp 0.3s ease-out;
+}
+
+/* Botones con iconos mejorados */
+.btn i {
+  vertical-align: middle;
+}
+
+/* Estados de los badges */
+.badge-label {
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+}
+
+/* Iconos PDF grandes */
+.pdf-icon-large {
+  font-size: 4rem;
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+.pdf-icon-large:hover {
+  opacity: 1;
+}
+
+/* Estilos para la tabla moderna */
+.table > :not(caption) > * > * {
+  /*padding: 1rem;*/
+}
+
+.table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background-color: rgba(var(--bs-primary-rgb), 0.05);
+}
+
+/* Timeline vertical */
+.timeline-item {
+  position: relative;
+  padding-left: 3rem;
+  margin-bottom: 2rem;
+}
+
+.timeline-icon {
+  position: absolute;
+  left: 0;
+  top: 0.5rem;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 4px white;
+  z-index: 1;
+}
+
+/* Progreso visual */
+.progress-ring {
+  position: relative;
+  width: 60px;
+  height: 60px;
+}
+
+.progress-ring circle {
+  transition: stroke-dashoffset 0.35s;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}
+
+/* Efectos de archivo seleccionado */
+.file-preview {
+  border: 2px solid var(--bs-success);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  background: linear-gradient(135deg, rgba(var(--bs-success-rgb), 0.1) 0%, rgba(var(--bs-success-rgb), 0.05) 100%);
+}
+
+/* Botones con estados mejorados */
+.btn-upload {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-upload::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition:
+    width 0.6s,
+    height 0.6s;
+}
+
+.btn-upload:hover::after {
+  width: 300px;
+  height: 300px;
+}
+
+/* Input file personalizado */
+.custom-file-upload {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  background: linear-gradient(135deg, var(--bs-primary) 0%, var(--bs-primary-dark) 100%);
+  color: white;
+  border-radius: 0.5rem;
+  transition: transform 0.2s;
+}
+
+.custom-file-upload:hover {
+  transform: scale(1.05);
+}
+
+/* Efectos de skeleton loader */
+@keyframes skeleton-loading {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200px 100%;
+  animation: skeleton-loading 1.5s infinite;
+}
+
+/* Estilos responsivos mejorados */
+@media (max-width: 768px) {
+  .timeline-item {
+    padding-left: 2.5rem;
+  }
+
+  .timeline-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .pdf-icon-large {
+    font-size: 3rem;
+  }
+}
+
+/* Estados de accesibilidad */
+.btn:focus-visible {
+  outline: 2px solid var(--bs-primary);
+  outline-offset: 2px;
+}
+
+/* Tooltips personalizados (si usas Bootstrap tooltips) */
+.tooltip-inner {
+  max-width: 250px;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+/* Indicador de carga */
+.upload-progress {
+  position: relative;
+  height: 4px;
+  background: #e9ecef;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.upload-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--bs-primary), var(--bs-info));
+  animation: progress-animation 1.5s infinite;
+}
+
+@keyframes progress-animation {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Badges con pulso */
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.badge-pulse {
+  animation: pulse 2s infinite;
+}
+
+/* Cards con gradientes sutiles */
+.card-gradient-success {
+  background: linear-gradient(135deg, #ffffff 0%, rgba(var(--bs-success-rgb), 0.05) 100%);
+}
+
+.card-gradient-danger {
+  background: linear-gradient(135deg, #ffffff 0%, rgba(var(--bs-danger-rgb), 0.05) 100%);
+}
+
+/* Separador con texto */
+.divider-text {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #6c757d;
+  margin: 1.5rem 0;
+}
+
+.divider-text::before,
+.divider-text::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.divider-text::before {
+  margin-right: 1rem;
+}
+
+.divider-text::after {
+  margin-left: 1rem;
+}
+
+/* Sombras personalizadas */
+.shadow-soft {
+  box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.075);
+}
+
+.shadow-hover {
+  transition: box-shadow 0.3s ease;
+}
+
+.shadow-hover:hover {
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.15);
+}

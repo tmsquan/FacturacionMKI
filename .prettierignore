@@ -1,0 +1,7 @@
+#ignorar dependencias
+node_modules
+/build
+/dist
+
+#ignorar configuracion local 
+.vscode
