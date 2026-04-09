@@ -26,7 +26,7 @@ export const initialState = {
   leftSidebarViewType: leftSidebarViewTypes.DEFAULT,
   leftSidebarImageType: leftSidebarImageTypes.NONE,
   preloader: preloaderTypes.DISABLE,
-  backgroundImageType: backgroundImageTypes.IMG3,
+  backgroundImageType: backgroundImageTypes.NONE,
   sidebarVisibilitytype: sidebarVisibilitytypes.SHOW
 };
 

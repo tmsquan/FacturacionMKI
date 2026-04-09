@@ -50,7 +50,7 @@ const leftSidebarImageTypes = {
   NONE: "none",
   IMG1: "img-1",
   IMG2: "img-2",
-  IMG3: "img-3",
+  IMG3: "img-4",
   IMG4: "img-4",
 };
 
@@ -63,7 +63,7 @@ const backgroundImageTypes = {
   NONE: "none",
   IMG1: "img-1",
   IMG2: "img-2",
-  IMG3: "img-3",
+  IMG3: "img-4",
 };
 
 const sidebarVisibilitytypes = {
